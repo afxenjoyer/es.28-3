@@ -7,6 +7,8 @@ namespace es._28_3
 {
     public class Villa : Appartamento
     {
+        public Villa() {}
+
         public Villa(Guid id, string indirizzo, int cap, string città, int superficie, int numVani, int numBagni, int dimensioneGiardino) :
             base(id, indirizzo, cap, città, superficie, numVani, numBagni)
         {

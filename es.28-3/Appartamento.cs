@@ -7,6 +7,8 @@ namespace es._28_3
 {
     public class Appartamento : Immobile
     {
+        public Appartamento() {}
+
         public Appartamento(Guid id, string indirizzo, int cap, string città, int superficie, int numVani, int numBagni) :
             base(id, indirizzo, cap, città, superficie)
         {
